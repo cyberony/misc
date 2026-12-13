@@ -1,0 +1,8 @@
+<p>What interests me the most about AI is being able to use it to build useful tools.&nbsp;<span>Coming from a software engineering background, I’ve always enjoyed building things and figuring out how to make them work, especially how, with AI, we can design systems that people can trust and how the choices made when building them can greatly affect those using the system.</span></p>
+<p>&nbsp;</p>
+<p><span>My main interests are design, safety, security and ethics. How much responsibility we should give an AI system and how to make sure people understand what they are doing when using these systems, especially at a larger scale.</span></p>
+<p>&nbsp;</p>
+<p><span>I'm also really interested in smart cities, systems that can recognize potential problems and help people respond sooner, enhancing our response in high crises. However, with AI this integrated into our world how do we ensure our privacy is protected? How can we have a smart city that people trust and are confident their information is not being misused?</span></p>
+<p><span>I’m curious about how AI can work with sensitive information while protecting it, including whether we can build practical systems that learn from or process data while it stays encrypted.&nbsp;</span></p>
+<p>&nbsp;</p>
+<p>AI will no doubt be part of our everyday life, which makes building systems with their impact and data privacy in mind all the more crucial. I’m still figuring out exactly what I want to work on, but I know I want design, safety, ethics, and privacy to be central to all future systems, whether I build them or someone else does.</p>
