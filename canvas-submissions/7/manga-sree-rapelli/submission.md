@@ -1,0 +1,7 @@
+<p>At the beginning of the quarter, I saw AI as a helpful assistant that could do good or harm depending on the person using it. I still believe that, but my view has changed in one big way.</p>
+<p>Before, AI felt a little magical. Now I see it as math. In the end, AI is algorithms, and algorithms are patterns and probability. Once the magic faded, I started to see AI as a tool that takes whatever shape its builder gives it.</p>
+<p>That gave me a sense of responsibility. As an AI student, I don't just want to build AI that works. I want to build AI that is reliable and creates real impact.</p>
+<p>I also realized that we get excited about what AI can do, but we rarely measure the value it actually creates. Many companies use AI because it is the trending technology, yet they struggle to show what it has really given them.</p>
+<p>AI is also expensive. It needs a lot of computing power, energy, and money. Still, we often use it for small, everyday tasks like writing an email, as if it costs nothing. I now think AI should be treated more like a luxury: something powerful that we use with purpose.</p>
+<p>Going forward, I want AI to be used for real needs, not for show. Before building or using AI, I want to ask: Is it really needed? What does it cost? Is the value worth it? Two years ago, AI was magic to me. Today it is math, and with that comes responsibility.</p>
+<hr>

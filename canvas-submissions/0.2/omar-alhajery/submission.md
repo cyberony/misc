@@ -1,0 +1,9 @@
+<p>I think recent AI advancements are incredibly interesting, today, it is the pinnacle of all scientific advancements, thousands of years of accumulative human knowledge has led to this point.</p>
+<p>Yes the the breakthrough of LLMs starting with ChatGPT is an important inflection point, but a lot of people don't realize that there are many AI breakthroughs before ChatGPT, Google search engine is another important one, "Google it" it changed how we look for information, also social media is another example and it is running on AI algorithms maximizing user screen time, I think this one is more of a negative example than a positive one but it is important nonetheless, Gaming is bigger than ever and is based on AI principles now more than ever, GTA 5, a video game released in 2013, became the fastest and highest selling entertainment product in history with more than $10 Billion (!!) in revenue, surpassing all movies, books, music ...etc, and there countless other examples of AI use cases especially in Internet &amp; software industries.</p>
+<p>I am excited to see what happens next, however, I am also, for lack of a better word, scared.</p>
+<p>Not because I'm scared of terminator robots trying to kill us - which is absolutely probable and valid scenario to be scared of - I am scared that this technology is incredibly powerful and is getting more powerful, no corporation, company, or individual should have this much power, and yet there's immense power in the hands of few, and the economic battle between the U.S and China would not allow for proper guardrails to be put in place, as both superpowers would not trust each other to actually and effectively enforce guardrails on frontier technology.</p>
+<p>So I guess we should just hope that these power people advancing the frontier, are especially benevolent, kind people... one could only hope.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>

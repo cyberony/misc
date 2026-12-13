@@ -1,0 +1,1032 @@
+{
+  "course": {
+    "id": 257776,
+    "name": "MSAI 348 - Intro to AI",
+    "code": "2026FA_MSAI_348-0_SEC1"
+  },
+  "exported_at": "2026-12-13T01:36:13-06:00",
+  "assignments": {
+    "0.2": {
+      "id": 1838466,
+      "name": "Assignment 0.2 - Thoughts on AI",
+      "submission_types": [
+        "online_text_entry"
+      ]
+    },
+    "7": {
+      "id": 1862194,
+      "name": "Assignment 7 - Post-quarter Thoughts on AI",
+      "submission_types": [
+        "online_text_entry"
+      ]
+    }
+  },
+  "students": [
+    {
+      "name": "Omar Alhajery",
+      "sortable_name": "Alhajery, Omar",
+      "canvas_user_id": 317150,
+      "slug": "omar-alhajery",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T02:07:15Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-11T04:56:58Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Lateen Alhurasen",
+      "sortable_name": "Alhurasen, Lateen",
+      "canvas_user_id": 314281,
+      "slug": "lateen-alhurasen",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T02:25:46Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T15:53:35Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Sabrina Arshad",
+      "sortable_name": "Arshad, Sabrina",
+      "canvas_user_id": 308873,
+      "slug": "sabrina-arshad",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T02:49:17Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T23:24:27Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Pravalika Arunkumar",
+      "sortable_name": "Arunkumar, Pravalika",
+      "canvas_user_id": 308870,
+      "slug": "pravalika-arunkumar",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T17:41:43Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T02:56:42Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Arjun Vijay Avadhanam",
+      "sortable_name": "Avadhanam, Arjun Vijay",
+      "canvas_user_id": 308871,
+      "slug": "arjun-vijay-avadhanam",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T16:14:21Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T04:21:34Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Zhansaya Batyrbek",
+      "sortable_name": "Batyrbek, Zhansaya",
+      "canvas_user_id": 308874,
+      "slug": "zhansaya-batyrbek",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T19:56:56Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T19:15:18Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Angad Bawa",
+      "sortable_name": "Bawa, Angad",
+      "canvas_user_id": 310966,
+      "slug": "angad-bawa",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T02:04:24Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "missing",
+          "workflow_state": "unsubmitted",
+          "submitted_at": null,
+          "late": false,
+          "filenames": []
+        }
+      }
+    },
+    {
+      "name": "Emily Cords",
+      "sortable_name": "Cords, Emily",
+      "canvas_user_id": 308875,
+      "slug": "emily-cords",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T19:49:09Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-07T20:16:40Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Sai Charan Guntupalli",
+      "sortable_name": "Guntupalli, Sai Charan",
+      "canvas_user_id": 311832,
+      "slug": "sai-charan-guntupalli",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T20:41:15Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T02:10:28Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Ananya Iyengar",
+      "sortable_name": "Iyengar, Ananya",
+      "canvas_user_id": 308879,
+      "slug": "ananya-iyengar",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T22:32:22Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T00:51:50Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Bowen Jiang",
+      "sortable_name": "Jiang, Bowen",
+      "canvas_user_id": 308881,
+      "slug": "bowen-jiang",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T21:01:12Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T19:04:11Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Haoning Jiang",
+      "sortable_name": "Jiang, Haoning",
+      "canvas_user_id": 314283,
+      "slug": "haoning-jiang",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T03:59:37Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T23:23:00Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Jiaying Jiang",
+      "sortable_name": "Jiang, Jiaying",
+      "canvas_user_id": 308882,
+      "slug": "jiaying-jiang",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T06:41:59Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T21:13:24Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Yushu Jiang",
+      "sortable_name": "Jiang, Yushu",
+      "canvas_user_id": 308884,
+      "slug": "yushu-jiang",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T01:29:14Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-09T19:00:55Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Xinyun Li",
+      "sortable_name": "Li, Xinyun",
+      "canvas_user_id": 314285,
+      "slug": "xinyun-li",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T03:09:51Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T14:12:23Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Lingjie Liao",
+      "sortable_name": "Liao, Lingjie",
+      "canvas_user_id": 314284,
+      "slug": "lingjie-liao",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T18:30:06Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-11T17:12:45Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Hanzhang Liu",
+      "sortable_name": "Liu, Hanzhang",
+      "canvas_user_id": 315243,
+      "slug": "hanzhang-liu",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T01:19:00Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T11:23:19Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Minghao Luo",
+      "sortable_name": "Luo, Minghao",
+      "canvas_user_id": 293212,
+      "slug": "minghao-luo",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T01:09:39Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T22:35:30Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Rohan Mangatt",
+      "sortable_name": "Mangatt, Rohan",
+      "canvas_user_id": 308886,
+      "slug": "rohan-mangatt",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T00:37:02Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T00:10:57Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Chenjie Ni",
+      "sortable_name": "Ni, Chenjie",
+      "canvas_user_id": 287751,
+      "slug": "chenjie-ni",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T23:22:30Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T02:53:47Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Manga Sree Rapelli",
+      "sortable_name": "Rapelli, Manga Sree",
+      "canvas_user_id": 312358,
+      "slug": "manga-sree-rapelli",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T17:28:00Z",
+          "late": true,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T05:17:15Z",
+          "late": true,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Aadee Vinay Sawarkar",
+      "sortable_name": "Sawarkar, Aadee Vinay",
+      "canvas_user_id": 308889,
+      "slug": "aadee-vinay-sawarkar",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T01:14:26Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T00:45:22Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Arhan Keyur Sheth",
+      "sortable_name": "Sheth, Arhan Keyur",
+      "canvas_user_id": 308890,
+      "slug": "arhan-keyur-sheth",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T00:34:34Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-06T20:05:44Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Test Student",
+      "sortable_name": "Student, Test",
+      "canvas_user_id": 322363,
+      "slug": "test-student",
+      "assignments": {
+        "0.2": {
+          "status": "missing",
+          "workflow_state": "graded",
+          "submitted_at": null,
+          "late": false,
+          "filenames": []
+        },
+        "7": {
+          "status": "missing",
+          "workflow_state": "unsubmitted",
+          "submitted_at": null,
+          "late": false,
+          "filenames": []
+        }
+      }
+    },
+    {
+      "name": "Kriti Sujeeth",
+      "sortable_name": "Sujeeth, Kriti",
+      "canvas_user_id": 291412,
+      "slug": "kriti-sujeeth",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T17:25:36Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T05:15:28Z",
+          "late": true,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Yalong Sun",
+      "sortable_name": "Sun, Yalong",
+      "canvas_user_id": 318204,
+      "slug": "yalong-sun",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T04:48:11Z",
+          "late": true,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T04:31:58Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Mahesh Uike",
+      "sortable_name": "Uike, Mahesh",
+      "canvas_user_id": 312938,
+      "slug": "mahesh-uike",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T03:00:45Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T01:06:20Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Siddharth Venkatesh",
+      "sortable_name": "Venkatesh, Siddharth",
+      "canvas_user_id": 310969,
+      "slug": "siddharth-venkatesh",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T02:14:33Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T04:49:21Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Saipranav Vojjala",
+      "sortable_name": "Vojjala, Saipranav",
+      "canvas_user_id": 308894,
+      "slug": "saipranav-vojjala",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T22:09:46Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T16:15:47Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Hongyu Wang",
+      "sortable_name": "Wang, Hongyu",
+      "canvas_user_id": 312937,
+      "slug": "hongyu-wang",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T20:51:46Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T21:08:45Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Yue Wang",
+      "sortable_name": "Wang, Yue",
+      "canvas_user_id": 108173,
+      "slug": "yue-wang",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T14:40:55Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-09T16:44:32Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Aditya Warrier",
+      "sortable_name": "Warrier, Aditya",
+      "canvas_user_id": 293214,
+      "slug": "aditya-warrier",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T18:17:10Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T20:02:59Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Honglin Xie",
+      "sortable_name": "Xie, Honglin",
+      "canvas_user_id": 314794,
+      "slug": "honglin-xie",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T02:38:16Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T18:49:34Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Eric Yang",
+      "sortable_name": "Yang, Eric",
+      "canvas_user_id": 218704,
+      "slug": "eric-yang",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T00:20:18Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-09T05:54:20Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Rui Yang",
+      "sortable_name": "Yang, Rui",
+      "canvas_user_id": 290959,
+      "slug": "rui-yang",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T00:41:38Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-12T20:17:09Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Yukun Yao",
+      "sortable_name": "Yao, Yukun",
+      "canvas_user_id": 311361,
+      "slug": "yukun-yao",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-01T21:39:51Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-09T23:48:49Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Ahmed Zaki",
+      "sortable_name": "Zaki, Ahmed",
+      "canvas_user_id": 148969,
+      "slug": "ahmed-zaki",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T20:37:07Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "missing",
+          "workflow_state": "unsubmitted",
+          "submitted_at": null,
+          "late": false,
+          "filenames": []
+        }
+      }
+    },
+    {
+      "name": "Fengjiao Zhang",
+      "sortable_name": "Zhang, Fengjiao",
+      "canvas_user_id": 308896,
+      "slug": "fengjiao-zhang",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-02T20:29:13Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-13T02:15:55Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Minyang Zhang",
+      "sortable_name": "Zhang, Minyang",
+      "canvas_user_id": 308898,
+      "slug": "minyang-zhang",
+      "assignments": {
+        "0.2": {
+          "status": "present",
+          "workflow_state": "graded",
+          "submitted_at": "2026-10-03T01:38:11Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        },
+        "7": {
+          "status": "present",
+          "workflow_state": "submitted",
+          "submitted_at": "2026-12-10T20:28:43Z",
+          "late": false,
+          "filenames": [
+            "submission.md"
+          ]
+        }
+      }
+    }
+  ]
+}
